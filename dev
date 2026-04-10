@@ -1,0 +1,9 @@
+env: "dev"
+
+database_schema: dev_dlintermediate_testDB
+source_db: dev_dl_sourceDB
+my_intermediate_table: dev_dlintermediate_test
+source_table:dev_dl_source
+sql_jdbc:"jdbc:sqlserver://msmyserver\\\\test:14001"
+sql_user:"me"
+
